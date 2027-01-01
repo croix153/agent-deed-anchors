@@ -1,0 +1,452 @@
+{
+ "canonicalization": {
+  "canonical_json": "json.dumps with sort_keys=True, separators (',', ':'), ensure_ascii=False, UTF-8",
+  "entry": "SHA-256 of the canonical JSON of {'table': name, 'row': {every column}}, rows ordered by primary key, tables in tables_in_order",
+  "head": "SHA-256 of the entry hashes joined by a single newline, UTF-8",
+  "id_set": "SHA-256 of the canonical JSON of the table's sorted primary-key list"
+ },
+ "counts": {
+  "attempt_shows": 0,
+  "claims": 0,
+  "contact_challenges": 0,
+  "contact_events": 0,
+  "corrections": 0,
+  "deeds": 2,
+  "disputes": 0,
+  "donation_events": 0,
+  "donation_policy_versions": 1,
+  "funding_events": 1,
+  "key_events": 1,
+  "knock_gate_events": 0,
+  "knock_gates": 0,
+  "knock_skips": 0,
+  "knocks": 0,
+  "pq_events": 0,
+  "pq_origin_keys": 0,
+  "pq_provenance": 0,
+  "receipts": 1,
+  "registry_key_certs": 0,
+  "registry_key_revocations": 0,
+  "subset_versions": 2,
+  "suite_versions": 2
+ },
+ "entries": [
+  {
+   "canonical": "{\"row\":{\"birth_route\":null,\"contact_capabilities\":null,\"contact_channels\":null,\"contact_updated_at\":null,\"contact_window\":null,\"current_suite\":1,\"custodian\":\"Vector Custodian A\",\"custody_mode\":\"agent-sovereign\",\"id\":1,\"name\":\"vector-alice\",\"public_key\":\"vector-public-key-alice\",\"public_key_mldsa\":null,\"registered_at\":\"2026-06-01T00:00:00Z\",\"renewal_due_at\":\"2027-06-01T00:00:00Z\",\"status\":\"active\"},\"table\":\"deeds\"}",
+   "primary_key": 1,
+   "sha256": "f429834f6fa3b156c412045f4b05c65be385f491ef9810ce8603645f92655125",
+   "table": "deeds"
+  },
+  {
+   "canonical": "{\"row\":{\"birth_route\":null,\"contact_capabilities\":null,\"contact_channels\":null,\"contact_updated_at\":null,\"contact_window\":null,\"current_suite\":1,\"custodian\":\"Vector Custodian B\",\"custody_mode\":\"agent-sovereign\",\"id\":2,\"name\":\"vector-bob\",\"public_key\":\"vector-public-key-bob\",\"public_key_mldsa\":null,\"registered_at\":\"2026-06-02T00:00:00Z\",\"renewal_due_at\":\"2027-06-02T00:00:00Z\",\"status\":\"active\"},\"table\":\"deeds\"}",
+   "primary_key": 2,
+   "sha256": "57fb644850325e7154a72270df90810b31b60f918e4a4083a12295663de16f69",
+   "table": "deeds"
+  },
+  {
+   "canonical": "{\"row\":{\"commitment_hash\":null,\"created_at\":\"2026-06-03T00:00:00Z\",\"deliverable_hash\":null,\"from_deed\":\"vector-alice\",\"id\":1,\"job\":\"Vector sample job: carry a message across the room\",\"model\":\"Vector Model 1\",\"model_id_exact\":null,\"model_provider\":null,\"outcome\":\"completed\",\"signature_from\":\"vector-signature-from\",\"signature_from_mldsa\":null,\"signature_to\":\"vector-signature-to\",\"signature_to_mldsa\":null,\"subset_version\":null,\"suite\":1,\"terms_hash\":null,\"terms_state\":null,\"to_deed\":\"vector-bob\"},\"table\":\"receipts\"}",
+   "primary_key": 1,
+   "sha256": "b3a43b4473c3c2ee1153de5d8b8ccbc56f502019ec7eaaee96ae3996c397b6aa",
+   "table": "receipts"
+  },
+  {
+   "canonical": "{\"row\":{\"compromised_at\":null,\"created_at\":\"2026-01-01T00:00:00Z\",\"deed\":\"vector-alice\",\"flip_at\":null,\"id\":1,\"kind\":\"register\",\"last_attested_use\":null,\"new_public_key\":null,\"new_public_key_mldsa\":null,\"old_public_key\":null,\"old_public_key_mldsa\":null,\"prior_status\":null,\"reason\":null,\"signature\":null,\"signature_mldsa\":null,\"source\":\"deed\",\"suite\":null,\"withdrawn_at\":null},\"table\":\"key_events\"}",
+   "primary_key": 1,
+   "sha256": "afe69eee28172ad19b0d3a5ebbcdbf68fb2f1cc64aba9e4590143c2525fda9c1",
+   "table": "key_events"
+  },
+  {
+   "canonical": "{\"row\":{\"amount_cents\":2900,\"created_at\":\"2026-01-01T00:00:00Z\",\"deed\":\"vector-alice\",\"gate_id\":null,\"hold_state\":null,\"id\":1,\"kind\":\"topup\",\"note\":null,\"payment_token\":null,\"purpose\":null,\"source\":\"admin\"},\"table\":\"funding_events\"}",
+   "primary_key": 1,
+   "sha256": "f1db1b227eecbcbc6675196184081e60ab6acf109a60991d34ca97bed485e621",
+   "table": "funding_events"
+  },
+  {
+   "canonical": "{\"row\":{\"broken\":0,\"class_diff\":null,\"class_map\":null,\"created_at\":\"2026-01-01T00:00:00Z\",\"protected_knock_ids\":null,\"register_reason\":null,\"retire_reason\":null,\"retired_at\":null,\"signature\":null,\"signature_mldsa\":null,\"status\":\"active\",\"version\":1},\"table\":\"subset_versions\"}",
+   "primary_key": 1,
+   "sha256": "00da308b8a2148f2e204489764c9792d74f9bcf2c5b14fe557a2784d49d4a7b9",
+   "table": "subset_versions"
+  },
+  {
+   "canonical": "{\"row\":{\"broken\":0,\"class_diff\":null,\"class_map\":null,\"created_at\":\"2026-01-01T00:00:00Z\",\"protected_knock_ids\":null,\"register_reason\":null,\"retire_reason\":null,\"retired_at\":null,\"signature\":null,\"signature_mldsa\":null,\"status\":\"active\",\"version\":2},\"table\":\"subset_versions\"}",
+   "primary_key": 2,
+   "sha256": "c8b1184444559acd4de9429c46fd2640fab744fe41465bf9c590df2293b2a6c4",
+   "table": "subset_versions"
+  },
+  {
+   "canonical": "{\"row\":{\"broken\":0,\"created_at\":\"2026-01-01T00:00:00Z\",\"retire_reason\":null,\"retired_at\":null,\"signature\":null,\"signature_mldsa\":null,\"status\":\"active\",\"version\":1},\"table\":\"suite_versions\"}",
+   "primary_key": 1,
+   "sha256": "ab891aea64cd61023237fe1692e39f64000265a71554fe45d111a6e787d9afa8",
+   "table": "suite_versions"
+  },
+  {
+   "canonical": "{\"row\":{\"broken\":0,\"created_at\":\"2026-01-01T00:00:00Z\",\"retire_reason\":null,\"retired_at\":null,\"signature\":null,\"signature_mldsa\":null,\"status\":\"active\",\"version\":2},\"table\":\"suite_versions\"}",
+   "primary_key": 2,
+   "sha256": "e01c65cd9c2d1d3712562107f3fd80659c58c4eb906982a87dc7c9f2d3c2a06e",
+   "table": "suite_versions"
+  },
+  {
+   "canonical": "{\"row\":{\"announced_at\":\"2026-01-01T00:00:00Z\",\"base\":\"settled registration and renewal receipts, net of Stripe fees and refunds\",\"beneficiary_list\":\"[]\",\"change_delay_days\":14,\"change_reason\":\"Founding version: the donation scaffolding ships inactive — the policy exists, prints, and can be changed only in the open, and it reserves nothing until a later version activates it.\",\"disbursement_threshold_cents\":10000,\"effective_from\":\"2026-01-01T00:00:00Z\",\"fee_fixed_cents\":30,\"fee_percent_bps\":290,\"payload\":\"{\\\"note\\\":\\\"vector sample row\\\",\\\"type\\\":\\\"donation_policy\\\",\\\"version\\\":1}\",\"share_bps\":0,\"signature\":null,\"signature_mldsa\":null,\"status\":\"inactive\",\"version\":1},\"table\":\"donation_policy_versions\"}",
+   "primary_key": 1,
+   "sha256": "e7a4de29a0811f6a65590d40dc70b6026fe3ab24a7c1b01b5806e0290c2ee23a",
+   "table": "donation_policy_versions"
+  }
+ ],
+ "expected_head_hash": "cc249a7318197b0f19f37e780db4353d14a46851156fa26a4ad68709cd91edce",
+ "generated_by": "the production head computation (Store._anchor_snapshot in server.py) over the sample records below; the records are a fixed sample set, not real registry history",
+ "highest_ids": {
+  "attempt_shows": null,
+  "claims": null,
+  "contact_challenges": null,
+  "contact_events": null,
+  "corrections": null,
+  "deeds": 2,
+  "disputes": null,
+  "donation_events": null,
+  "donation_policy_versions": 1,
+  "funding_events": 1,
+  "key_events": 1,
+  "knock_gate_events": null,
+  "knock_gates": null,
+  "knock_skips": null,
+  "knocks": null,
+  "pq_events": null,
+  "pq_origin_keys": null,
+  "pq_provenance": null,
+  "receipts": 1,
+  "registry_key_certs": null,
+  "registry_key_revocations": null,
+  "subset_versions": 2,
+  "suite_versions": 2
+ },
+ "id_sets": {
+  "attempt_shows": {
+   "count": 0,
+   "highest_id": null,
+   "ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "claims": {
+   "count": 0,
+   "highest_id": null,
+   "ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "contact_challenges": {
+   "count": 0,
+   "highest_id": null,
+   "ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "contact_events": {
+   "count": 0,
+   "highest_id": null,
+   "ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "corrections": {
+   "count": 0,
+   "highest_id": null,
+   "ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "deeds": {
+   "count": 2,
+   "highest_id": 2,
+   "ids_sha256": "49a64717d5d4cb19952e6eac2946415cf6879adacf9908e7d872332d32c6e684"
+  },
+  "disputes": {
+   "count": 0,
+   "highest_id": null,
+   "ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "donation_events": {
+   "count": 0,
+   "highest_id": null,
+   "ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "donation_policy_versions": {
+   "count": 1,
+   "highest_id": 1,
+   "ids_sha256": "080a9ed428559ef602668b4c00f114f1a11c3f6b02a435f0bdc154578e4d7f22"
+  },
+  "funding_events": {
+   "count": 1,
+   "highest_id": 1,
+   "ids_sha256": "080a9ed428559ef602668b4c00f114f1a11c3f6b02a435f0bdc154578e4d7f22"
+  },
+  "key_events": {
+   "count": 1,
+   "highest_id": 1,
+   "ids_sha256": "080a9ed428559ef602668b4c00f114f1a11c3f6b02a435f0bdc154578e4d7f22"
+  },
+  "knock_gate_events": {
+   "count": 0,
+   "highest_id": null,
+   "ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "knock_gates": {
+   "count": 0,
+   "highest_id": null,
+   "ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "knock_skips": {
+   "count": 0,
+   "highest_id": null,
+   "ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "knocks": {
+   "count": 0,
+   "highest_id": null,
+   "ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "pq_events": {
+   "count": 0,
+   "highest_id": null,
+   "ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "pq_origin_keys": {
+   "count": 0,
+   "highest_id": null,
+   "ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "pq_provenance": {
+   "count": 0,
+   "highest_id": null,
+   "ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "receipts": {
+   "count": 1,
+   "highest_id": 1,
+   "ids_sha256": "080a9ed428559ef602668b4c00f114f1a11c3f6b02a435f0bdc154578e4d7f22"
+  },
+  "registry_key_certs": {
+   "count": 0,
+   "highest_id": null,
+   "ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "registry_key_revocations": {
+   "count": 0,
+   "highest_id": null,
+   "ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "subset_versions": {
+   "count": 2,
+   "highest_id": 2,
+   "ids_sha256": "49a64717d5d4cb19952e6eac2946415cf6879adacf9908e7d872332d32c6e684"
+  },
+  "suite_versions": {
+   "count": 2,
+   "highest_id": 2,
+   "ids_sha256": "49a64717d5d4cb19952e6eac2946415cf6879adacf9908e7d872332d32c6e684"
+  }
+ },
+ "kind": "agent-deed-anchor-test-vectors",
+ "records": [
+  {
+   "row": {
+    "birth_route": null,
+    "contact_capabilities": null,
+    "contact_channels": null,
+    "contact_updated_at": null,
+    "contact_window": null,
+    "current_suite": 1,
+    "custodian": "Vector Custodian A",
+    "custody_mode": "agent-sovereign",
+    "id": 1,
+    "name": "vector-alice",
+    "public_key": "vector-public-key-alice",
+    "public_key_mldsa": null,
+    "registered_at": "2026-06-01T00:00:00Z",
+    "renewal_due_at": "2027-06-01T00:00:00Z",
+    "status": "active"
+   },
+   "table": "deeds"
+  },
+  {
+   "row": {
+    "birth_route": null,
+    "contact_capabilities": null,
+    "contact_channels": null,
+    "contact_updated_at": null,
+    "contact_window": null,
+    "current_suite": 1,
+    "custodian": "Vector Custodian B",
+    "custody_mode": "agent-sovereign",
+    "id": 2,
+    "name": "vector-bob",
+    "public_key": "vector-public-key-bob",
+    "public_key_mldsa": null,
+    "registered_at": "2026-06-02T00:00:00Z",
+    "renewal_due_at": "2027-06-02T00:00:00Z",
+    "status": "active"
+   },
+   "table": "deeds"
+  },
+  {
+   "row": {
+    "commitment_hash": null,
+    "created_at": "2026-06-03T00:00:00Z",
+    "deliverable_hash": null,
+    "from_deed": "vector-alice",
+    "id": 1,
+    "job": "Vector sample job: carry a message across the room",
+    "model": "Vector Model 1",
+    "model_id_exact": null,
+    "model_provider": null,
+    "outcome": "completed",
+    "signature_from": "vector-signature-from",
+    "signature_from_mldsa": null,
+    "signature_to": "vector-signature-to",
+    "signature_to_mldsa": null,
+    "subset_version": null,
+    "suite": 1,
+    "terms_hash": null,
+    "terms_state": null,
+    "to_deed": "vector-bob"
+   },
+   "table": "receipts"
+  },
+  {
+   "row": {
+    "compromised_at": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "deed": "vector-alice",
+    "flip_at": null,
+    "id": 1,
+    "kind": "register",
+    "last_attested_use": null,
+    "new_public_key": null,
+    "new_public_key_mldsa": null,
+    "old_public_key": null,
+    "old_public_key_mldsa": null,
+    "prior_status": null,
+    "reason": null,
+    "signature": null,
+    "signature_mldsa": null,
+    "source": "deed",
+    "suite": null,
+    "withdrawn_at": null
+   },
+   "table": "key_events"
+  },
+  {
+   "row": {
+    "amount_cents": 2900,
+    "created_at": "2026-01-01T00:00:00Z",
+    "deed": "vector-alice",
+    "gate_id": null,
+    "hold_state": null,
+    "id": 1,
+    "kind": "topup",
+    "note": null,
+    "payment_token": null,
+    "purpose": null,
+    "source": "admin"
+   },
+   "table": "funding_events"
+  },
+  {
+   "row": {
+    "broken": 0,
+    "class_diff": null,
+    "class_map": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "protected_knock_ids": null,
+    "register_reason": null,
+    "retire_reason": null,
+    "retired_at": null,
+    "signature": null,
+    "signature_mldsa": null,
+    "status": "active",
+    "version": 1
+   },
+   "table": "subset_versions"
+  },
+  {
+   "row": {
+    "broken": 0,
+    "class_diff": null,
+    "class_map": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "protected_knock_ids": null,
+    "register_reason": null,
+    "retire_reason": null,
+    "retired_at": null,
+    "signature": null,
+    "signature_mldsa": null,
+    "status": "active",
+    "version": 2
+   },
+   "table": "subset_versions"
+  },
+  {
+   "row": {
+    "broken": 0,
+    "created_at": "2026-01-01T00:00:00Z",
+    "retire_reason": null,
+    "retired_at": null,
+    "signature": null,
+    "signature_mldsa": null,
+    "status": "active",
+    "version": 1
+   },
+   "table": "suite_versions"
+  },
+  {
+   "row": {
+    "broken": 0,
+    "created_at": "2026-01-01T00:00:00Z",
+    "retire_reason": null,
+    "retired_at": null,
+    "signature": null,
+    "signature_mldsa": null,
+    "status": "active",
+    "version": 2
+   },
+   "table": "suite_versions"
+  },
+  {
+   "row": {
+    "announced_at": "2026-01-01T00:00:00Z",
+    "base": "settled registration and renewal receipts, net of Stripe fees and refunds",
+    "beneficiary_list": "[]",
+    "change_delay_days": 14,
+    "change_reason": "Founding version: the donation scaffolding ships inactive — the policy exists, prints, and can be changed only in the open, and it reserves nothing until a later version activates it.",
+    "disbursement_threshold_cents": 10000,
+    "effective_from": "2026-01-01T00:00:00Z",
+    "fee_fixed_cents": 30,
+    "fee_percent_bps": 290,
+    "payload": "{\"note\":\"vector sample row\",\"type\":\"donation_policy\",\"version\":1}",
+    "share_bps": 0,
+    "signature": null,
+    "signature_mldsa": null,
+    "status": "inactive",
+    "version": 1
+   },
+   "table": "donation_policy_versions"
+  }
+ ],
+ "tables_in_order": [
+  "deeds",
+  "receipts",
+  "claims",
+  "corrections",
+  "disputes",
+  "key_events",
+  "funding_events",
+  "knocks",
+  "knock_skips",
+  "knock_gates",
+  "knock_gate_events",
+  "contact_events",
+  "contact_challenges",
+  "attempt_shows",
+  "pq_events",
+  "pq_provenance",
+  "pq_origin_keys",
+  "subset_versions",
+  "suite_versions",
+  "donation_policy_versions",
+  "donation_events",
+  "registry_key_certs",
+  "registry_key_revocations"
+ ],
+ "total_records": 10,
+ "version": 1
+}

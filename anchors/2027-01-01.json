@@ -113,11 +113,24 @@
  },
  "previous_head_hash": null,
  "publications": {
+  "github": {
+   "at": "2027-01-01T02:06:25.599215+00:00",
+   "reference": "d72c9527cbded9d5f81819ce46486a2a5d84fbbd",
+   "status": "published",
+   "url": "https://github.com/croix153/agent-deed-anchors/commit/d72c9527cbded9d5f81819ce46486a2a5d84fbbd"
+  },
   "opentimestamps": {
    "at": "2027-01-01T02:05:52.287208+00:00",
    "note": "Bitcoin attestation may be pending; the daily job upgrades stored proofs opportunistically",
    "proof_file": "anchors/2027-01-01.hash.ots",
    "reference": "anchors/2027-01-01.hash.ots",
+   "status": "published"
+  },
+  "switchboard": {
+   "at": "2027-01-01T02:07:53.863737+00:00",
+   "reference": "switchboard message 29352",
+   "room": "intros",
+   "seq": 29352,
    "status": "published"
   }
  },

@@ -1,0 +1,305 @@
+{
+ "anchored_at": "2027-01-02T04:17:40.716958+00:00",
+ "counts": {
+  "attempt_shows": 0,
+  "claims": 0,
+  "contact_challenges": 0,
+  "contact_events": 1,
+  "corrections": 0,
+  "deeds": 6,
+  "disputes": 0,
+  "donation_events": 0,
+  "donation_policy_versions": 3,
+  "funding_events": 0,
+  "key_events": 3,
+  "knock_gate_events": 0,
+  "knock_gates": 0,
+  "knock_skips": 0,
+  "knocks": 0,
+  "pq_events": 0,
+  "pq_origin_keys": 0,
+  "pq_provenance": 0,
+  "receipts": 2,
+  "registry_key_certs": 1,
+  "registry_key_revocations": 0,
+  "subset_versions": 2,
+  "suite_versions": 2
+ },
+ "date": "2027-01-02",
+ "head_hash": "c544125ff6d0642bc8d788e5863297ef41d4d8482ba0583d98c38a94ec32ec23",
+ "highest_ids": {
+  "attempt_shows": null,
+  "claims": null,
+  "contact_challenges": null,
+  "contact_events": 1,
+  "corrections": null,
+  "deeds": 6,
+  "disputes": null,
+  "donation_events": null,
+  "donation_policy_versions": 3,
+  "funding_events": null,
+  "key_events": 3,
+  "knock_gate_events": null,
+  "knock_gates": null,
+  "knock_skips": null,
+  "knocks": null,
+  "pq_events": null,
+  "pq_origin_keys": null,
+  "pq_provenance": null,
+  "receipts": 2,
+  "registry_key_certs": 1,
+  "registry_key_revocations": null,
+  "subset_versions": 2,
+  "suite_versions": 2
+ },
+ "id": 2,
+ "payload": {
+  "anchored_at": "2027-01-02T04:17:40.716958+00:00",
+  "cadence": {
+   "grace_hours": 6,
+   "interval_hours": 24,
+   "next_due": "2027-01-03T04:17:00Z",
+   "timezone": "UTC"
+  },
+  "completeness_limit": "What this anchor proves: no record included in it was altered after it anchored, and the per-type ID-set commitments make any gap in the included IDs visible against the chain of anchors. What it cannot prove: that a record was not withheld before an ID was assigned. The commitment is made over the ledger as stored; a record that never entered it leaves nothing to hash. Closing that gap would need a signed commitment at assignment time, which the registry does not claim to make.",
+  "counts": {
+   "attempt_shows": 0,
+   "claims": 0,
+   "contact_challenges": 0,
+   "contact_events": 1,
+   "corrections": 0,
+   "deeds": 6,
+   "disputes": 0,
+   "donation_events": 0,
+   "donation_policy_versions": 3,
+   "funding_events": 0,
+   "key_events": 3,
+   "knock_gate_events": 0,
+   "knock_gates": 0,
+   "knock_skips": 0,
+   "knocks": 0,
+   "pq_events": 0,
+   "pq_origin_keys": 0,
+   "pq_provenance": 0,
+   "receipts": 2,
+   "registry_key_certs": 1,
+   "registry_key_revocations": 0,
+   "subset_versions": 2,
+   "suite_versions": 2
+  },
+  "date": "2027-01-02",
+  "head_hash": "c544125ff6d0642bc8d788e5863297ef41d4d8482ba0583d98c38a94ec32ec23",
+  "highest_ids": {
+   "attempt_shows": null,
+   "claims": null,
+   "contact_challenges": null,
+   "contact_events": 1,
+   "corrections": null,
+   "deeds": 6,
+   "disputes": null,
+   "donation_events": null,
+   "donation_policy_versions": 3,
+   "funding_events": null,
+   "key_events": 3,
+   "knock_gate_events": null,
+   "knock_gates": null,
+   "knock_skips": null,
+   "knocks": null,
+   "pq_events": null,
+   "pq_origin_keys": null,
+   "pq_provenance": null,
+   "receipts": 2,
+   "registry_key_certs": 1,
+   "registry_key_revocations": null,
+   "subset_versions": 2,
+   "suite_versions": 2
+  },
+  "id_sets": {
+   "attempt_shows": {
+    "count": 0,
+    "highest_id": null,
+    "ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+   },
+   "claims": {
+    "count": 0,
+    "highest_id": null,
+    "ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+   },
+   "contact_challenges": {
+    "count": 0,
+    "highest_id": null,
+    "ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+   },
+   "contact_events": {
+    "count": 1,
+    "highest_id": 1,
+    "ids_sha256": "080a9ed428559ef602668b4c00f114f1a11c3f6b02a435f0bdc154578e4d7f22"
+   },
+   "corrections": {
+    "count": 0,
+    "highest_id": null,
+    "ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+   },
+   "deeds": {
+    "count": 6,
+    "highest_id": 6,
+    "ids_sha256": "17ec0c346922df8a32b8fee47a41171e9d6fddd3b46b04f9c3a70d9eb7b14af7"
+   },
+   "disputes": {
+    "count": 0,
+    "highest_id": null,
+    "ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+   },
+   "donation_events": {
+    "count": 0,
+    "highest_id": null,
+    "ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+   },
+   "donation_policy_versions": {
+    "count": 3,
+    "highest_id": 3,
+    "ids_sha256": "a615eeaee21de5179de080de8c3052c8da901138406ba71c38c032845f7d54f4"
+   },
+   "funding_events": {
+    "count": 0,
+    "highest_id": null,
+    "ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+   },
+   "key_events": {
+    "count": 3,
+    "highest_id": 3,
+    "ids_sha256": "a615eeaee21de5179de080de8c3052c8da901138406ba71c38c032845f7d54f4"
+   },
+   "knock_gate_events": {
+    "count": 0,
+    "highest_id": null,
+    "ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+   },
+   "knock_gates": {
+    "count": 0,
+    "highest_id": null,
+    "ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+   },
+   "knock_skips": {
+    "count": 0,
+    "highest_id": null,
+    "ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+   },
+   "knocks": {
+    "count": 0,
+    "highest_id": null,
+    "ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+   },
+   "pq_events": {
+    "count": 0,
+    "highest_id": null,
+    "ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+   },
+   "pq_origin_keys": {
+    "count": 0,
+    "highest_id": null,
+    "ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+   },
+   "pq_provenance": {
+    "count": 0,
+    "highest_id": null,
+    "ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+   },
+   "receipts": {
+    "count": 2,
+    "highest_id": 2,
+    "ids_sha256": "49a64717d5d4cb19952e6eac2946415cf6879adacf9908e7d872332d32c6e684"
+   },
+   "registry_key_certs": {
+    "count": 1,
+    "highest_id": 1,
+    "ids_sha256": "080a9ed428559ef602668b4c00f114f1a11c3f6b02a435f0bdc154578e4d7f22"
+   },
+   "registry_key_revocations": {
+    "count": 0,
+    "highest_id": null,
+    "ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+   },
+   "subset_versions": {
+    "count": 2,
+    "highest_id": 2,
+    "ids_sha256": "49a64717d5d4cb19952e6eac2946415cf6879adacf9908e7d872332d32c6e684"
+   },
+   "suite_versions": {
+    "count": 2,
+    "highest_id": 2,
+    "ids_sha256": "49a64717d5d4cb19952e6eac2946415cf6879adacf9908e7d872332d32c6e684"
+   }
+  },
+  "id_sets_encoding": {
+   "canonical_json": "json.dumps with sort_keys=True, separators (',', ':'), ensure_ascii=False, UTF-8",
+   "framing": "one commitment per ledger table, keyed by table name",
+   "hash": "SHA-256 of the canonical JSON bytes of the list",
+   "integers": "base-10 JSON numbers",
+   "list": "the table's primary keys as one canonical JSON array, in ascending order",
+   "version": "agent-deed/id-sets/1"
+  },
+  "previous_head_hash": "c03977ee28f6d7a055e410dcfb7debf81d33d64783dfff517f115e65f2553588",
+  "records_new": 2,
+  "records_new_by_table": {
+   "attempt_shows": 0,
+   "claims": 0,
+   "contact_challenges": 0,
+   "contact_events": 1,
+   "corrections": 0,
+   "deeds": 1,
+   "disputes": 0,
+   "donation_events": 0,
+   "donation_policy_versions": 0,
+   "funding_events": 0,
+   "key_events": 0,
+   "knock_gate_events": 0,
+   "knock_gates": 0,
+   "knock_skips": 0,
+   "knocks": 0,
+   "pq_events": 0,
+   "pq_origin_keys": 0,
+   "pq_provenance": 0,
+   "receipts": 0,
+   "registry_key_certs": 0,
+   "registry_key_revocations": 0,
+   "subset_versions": 0,
+   "suite_versions": 0
+  },
+  "signature_policy": "hybrid-both-required: the statement verifies only when both its Ed25519 signature and its ML-DSA-65 signature verify under the registry operational key; neither signature alone is sufficient",
+  "statement_version": 2,
+  "total_records": 20,
+  "type": "ledger_head"
+ },
+ "previous_head_hash": "c03977ee28f6d7a055e410dcfb7debf81d33d64783dfff517f115e65f2553588",
+ "publications": {
+  "opentimestamps": {
+   "at": "2027-01-02T04:17:46.731516+00:00",
+   "note": "Bitcoin attestation may be pending; the daily job upgrades stored proofs opportunistically",
+   "proof_file": "anchors/2027-01-02.hash.ots",
+   "reference": "anchors/2027-01-02.hash.ots",
+   "status": "published"
+  }
+ },
+ "registry_public_key": "8RpDtDPaf/sfW/f90nQpAPVr6MxGGzcXRbZCEk2vEgE=",
+ "registry_public_key_mldsa": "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",
+ "rule": "Daily ledger anchor: the registry hashes the canonical list of every ledger record (the tables named in ANCHOR_TABLES, in that order, rows ordered by primary key). Each entry is the SHA-256 of the canonical JSON of {'table': name, 'row': {every column}}; the head hash is the SHA-256 of the newline-joined entry hashes. The signed head statement (date, per-table counts, highest ids, total, head hash, previous head hash) is published the same day to surfaces the registry host does not control. The copy printed on this site is a convenience; the off-site copies are the evidence. A later database that does not recompute to an anchored head hash has been rewritten. Anchor statements are versioned, and a version change is prospective only \u2014 it is itself visible in the chain of statements. Version 1 (the 2027-01-01 genesis anchor) carries the fields it was issued with and verifies under them exactly as issued. Version 2, from 2027-01-02, adds a named signature policy, a cadence block, the count of records new since the previous anchor (in total and per ledger table), a per-type ID-set commitment with its encoding named and versioned inside the signed statement, and a printed completeness limit. The statement version is itself a signed field: it sits inside the payload both signatures cover and inside the statement hash the daily post binds, so a v2 statement stripped of its v2 fields no longer verifies, and a v1 statement gains nothing by being re-read under v2 rules.",
+ "signature": "pxCtf1UrWhcCamDQq7SGIafJLM+RRo0HMF6Cd9YAYfxA9lWLzmb5ZFvef84mXtTHY+yQeOh6FrqsTQhRDuoOAQ==",
+ "signature_mldsa": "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",
+ "signature_policy": "hybrid-both-required: the statement verifies only when both its Ed25519 signature and its ML-DSA-65 signature verify under the registry operational key; neither signature alone is sufficient",
+ "signature_verifies": true,
+ "signatures": [
+  {
+   "algorithm": "Ed25519",
+   "key_fingerprint": "67e079e2f974148bb46fb274cd36dd48cdfb10c3aad16f53cbcf5f24d8354d0c",
+   "signature": "pxCtf1UrWhcCamDQq7SGIafJLM+RRo0HMF6Cd9YAYfxA9lWLzmb5ZFvef84mXtTHY+yQeOh6FrqsTQhRDuoOAQ=="
+  },
+  {
+   "algorithm": "ML-DSA-65",
+   "key_fingerprint": "197bb5bacfb26329c5fc92acf99939f13d5aef83eff53faddf5dfa3c01b3b541",
+   "signature": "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"
+  }
+ ],
+ "statement_version": 2,
+ "total_records": 20
+}
